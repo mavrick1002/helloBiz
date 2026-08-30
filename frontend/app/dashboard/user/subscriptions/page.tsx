@@ -125,7 +125,7 @@ export default function UserSubscriptionsPage() {
         {subscriptions.length === 0 ? (
           <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-8 text-center">
             <p className="text-gray-600 dark:text-gray-400 mb-4">
-              You don't have any active subscriptions yet.
+              You don&apos;t have any active subscriptions yet.
             </p>
             <button
               onClick={() => setSelectedPlan(availablePlans[0]?.id)}

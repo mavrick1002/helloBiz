@@ -121,7 +121,7 @@ export default function CustomerReviews() {
                   </div>
                   
                   {/* Review Text */}
-                  <p className="review-text">"{review.review}"</p>
+                  <p className="review-text">&quot;{review.review}&quot;</p>
                   
                   {/* Author Info */}
                   <div className="author-info">

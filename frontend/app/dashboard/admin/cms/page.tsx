@@ -358,7 +358,7 @@ export default function AdminCMSPage() {
                             - {testimonial.author_title} at {testimonial.author_company}
                           </span>
                         </div>
-                        <p className="text-gray-700 dark:text-gray-300 mb-2">"{testimonial.content}"</p>
+                        <p className="text-gray-700 dark:text-gray-300 mb-2">&quot;{testimonial.content}&quot;</p>
                         <div className="text-yellow-500">{'⭐'.repeat(testimonial.rating)}</div>
                       </div>
                       <button
